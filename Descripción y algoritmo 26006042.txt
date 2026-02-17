@@ -1,0 +1,21 @@
+1. Explicación del Problema
+
+La empresa de seguros TK-U realiza actualmente sus cotizaciones de manera manual, lo que provoca retrasos y limita la cantidad de clientes atendidos a un máximo de 50 por día. Esto genera pérdidas de tiempo y posibles clientes. El problema consiste en que no existe un sistema automático que calcule el precio final de las cotizaciones de forma rápida y precisa. Por esta razón, se requiere desarrollar un programa que permita calcular el costo del seguro considerando las condiciones del asegurado: sue edad, su estado civil y la edad del cónyuge, así como el número de hijos. Cada una de estas condiciones genera recargos específicos sobre el precio base, y el programa debe aplicar dichas reglas para obtener el valor final de la cotización.
+
+2. Algoritmo de la Solución
+
+	1. Iniciar programa.
+	2. Definir el precio base del seguro.
+	3. Pedir la edad del asegurado.
+	4. Validar que sea mayor de edad (si no lo es, terminar el programa).
+	5. Calcular el recargo según la edad del asegurado:
+18 - 34 años -- +10% del precio base.
+25 - 49 años -- +20% del precio base.
+50 años o más -- +30% del precio base.
+	6. Preguntar si el asegurado está casado.
+	7. Si está casado, pedir la edad del cónyuge y calcular el recargo con las mismas reglas de edad.
+	8. Pedir el número de hijos.
+	9. Calcular el recargo por cada hijo (20% del precio base por hijo).
+	10. Sumar todos los recargos al precio base.
+	11. Mostrar el precio final de la cotización.
+	12. Fin del programa.
